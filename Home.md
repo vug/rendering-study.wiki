@@ -1,3 +1,6 @@
+# Dependencies
+
+[[Dependencies]]
 # Transparency Strategies
 
 ## Triangle Sorting
